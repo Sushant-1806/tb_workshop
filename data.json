@@ -1,0 +1,55 @@
+{
+  "passes": [
+    {
+      "id": "1761375893665",
+      "studentName": "Rahul",
+      "reason": "Medical emergency",
+      "status": "approved",
+      "remarks": "Approved for valid reason",
+      "timestamp": "2025-10-25T07:04:53.665Z",
+      "scanned": true
+    },
+    {
+      "id": "1761376052718",
+      "studentName": "Rahul",
+      "reason": "Medical emergency",
+      "status": "approved",
+      "remarks": "",
+      "timestamp": "2025-10-25T07:07:32.718Z",
+      "scanned": true
+    },
+    {
+      "id": "1761376202828",
+      "studentName": "Rahul",
+      "reason": "Medical emergency",
+      "status": "rejected",
+      "remarks": "",
+      "timestamp": "2025-10-25T07:10:02.828Z",
+      "scanned": false
+    },
+    {
+      "id": "1761376355007",
+      "studentName": "Sushant",
+      "reason": "Piles",
+      "status": "approved",
+      "remarks": "wtf",
+      "timestamp": "2025-10-25T07:12:35.007Z",
+      "scanned": true
+    }
+  ],
+  "users": {
+    "students": [
+      "Rahul",
+      "Priya",
+      "Amit"
+    ],
+    "moderators": [
+      "Dr. Sharma",
+      "Prof. Kumar"
+    ],
+    "gatekeepers": [
+      "Security1",
+      "Security2"
+    ]
+  }
+}
